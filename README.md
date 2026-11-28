@@ -1,6 +1,6 @@
 # Kotobagraph（コトバグラフ）
 
-音声・動画ファイルや録音から、日本語の文字起こしを作る Windows 用の無料アプリです。現在の版は **v2.1.0** です。
+音声・動画ファイルや録音から、日本語の文字起こしを作る Windows 用の無料アプリです。現在の版は **v2.1.1** です。
 OpenAI の音声認識モデル Whisper を使い、すべてお使いのパソコンの中で処理します（音声データは外部に送信されません）。
 
 *A free Windows app that transcribes audio and video files into text, entirely on your own PC, using Whisper models. (Japanese UI only.)*

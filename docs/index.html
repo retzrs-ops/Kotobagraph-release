@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kotobagraph（コトバグラフ）説明書 v2.1.1</title>
+<title>Kotobagraph（コトバグラフ）説明書 v2.1.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
@@ -159,7 +159,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
     <div>
       <h1 class="wordmark">Kotobagraph<span class="kana">コトバグラフ</span></h1>
       <p class="lead">音声・動画ファイルや録音から、文字起こしと議事録づくりの補助をする Windows 用の無料アプリです。OpenAI の音声認識モデル Whisper を使い、すべてお使いのパソコンの中で処理します。音声データは外部に送信されません。</p>
-      <span class="ver">説明書 v2.1.1（2026年11月）</span>
+      <span class="ver">説明書 v2.1.2（2026年12月）</span>
       <div class="cta">
         <a class="btn" id="dl" href="#">ダウンロード</a>
         <a class="btn ghost" href="#start">はじめての設定へ</a>
@@ -356,6 +356,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
     <section id="history">
       <h2>バージョン履歴</h2>
       <details class="qa" open><summary>新しい順（おもな変更）</summary><div><ul class="history">
+          <li><b>v2.1.2：</b>プログラムの中に、作者のパソコンのフォルダ名が残っていたのを取り除きました（機能の変更はありません）</li>
           <li><b>v2.1.1：</b>初回の起動や FFmpeg のダウンロードの後に「不足ファイルがあります (modelsフォルダ)」と出ていたのを修正（models フォルダは自動で作られます）</li>
           <li><b>v2.1.0：</b>議事録のデザインを4案から見本を見ながら選べるようにし、AI の返事を貼って Word・Outlook 向けにコピー、または HTML で保存できるように。議事録の様式 A〜D と、追加指示の入力欄を追加。録音タブで、録音を始める前でも音量メーターが動くように</li>
           <li><b>v2.0.0：</b>画面を新しく作り直し（2タブの構成と操作はそのまま）。録音タブ、用語プロファイル、自前の題名帯を追加。モデルは初回に自動取得、配布は zip 1つに。NVIDIA の CUDA は未対応に</li>

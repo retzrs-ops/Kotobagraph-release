@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kotobagraph（コトバグラフ）説明書 v2.1.2</title>
+<title>Kotobagraph（コトバグラフ）説明書 v2.2.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
@@ -159,7 +159,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
     <div>
       <h1 class="wordmark">Kotobagraph<span class="kana">コトバグラフ</span></h1>
       <p class="lead">音声・動画ファイルや録音から、文字起こしと議事録づくりの補助をする Windows 用の無料アプリです。OpenAI の音声認識モデル Whisper を使い、すべてお使いのパソコンの中で処理します。音声データは外部に送信されません。</p>
-      <span class="ver">説明書 v2.1.2（2026年12月）</span>
+      <span class="ver">説明書 v2.2.0（2026年12月）</span>
       <div class="cta">
         <a class="btn" id="dl" href="#">ダウンロード</a>
         <a class="btn ghost" href="#start">はじめての設定へ</a>
@@ -197,7 +197,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
       <ul>
         <li><b>ファイルを選ぶか、ドロップするだけ</b>：音声・動画ファイルを選ぶか、ウィンドウに入れて、文字起こしを始めます</li>
         <li><b>GPU か CPU で動く</b>：AMD / Intel の GPU（Vulkan）か CPU で動かします。GPU が無いパソコンでも、CPU で動きます。NVIDIA の CUDA には対応していません</li>
-        <li><b>モデルを選べる</b>：標準の <code>large-v3-turbo</code>、日本語特化の <code>kotoba-whisper-v2.0</code>、最高精度の <code>large-v3</code>、軽い <code>small</code>。モデルは初回に自動で取得します</li>
+        <li><b>モデルを選べる</b>：標準の <code>large-v3-turbo</code>、日本語特化の <code>kotoba-whisper-v2.0</code>、最高精度の <code>large-v3</code>、軽くて日本語専用の <code>haas-ja</code>（配布版では CPU で処理します）。モデルは初回に自動で取得します</li>
         <li><b>録音タブ</b>：聞こえているアプリ（またはマイク）の音を録音して、そのまま文字起こしに回せます</li>
         <li><b>用語プロファイル</b>：会議や案件ごとの専門用語を名前を付けて保存し、切り替えて使えます</li>
         <li><b>議事録づくりの補助</b>：議事録を作らせる指示文を付けてコピー（様式 A〜D、追加指示つき）。AI が返した議事録を貼り、4つのデザイン案から選んで、Word・Outlook 向けにコピー、または HTML で保存できます（AI は、ご自分でお使いのものを使います）</li>
@@ -233,7 +233,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
         <li><strong>zip を展開して、起動する</strong>ダウンロードした zip を右クリック →「すべて展開」。展開してできた <code>Kotobagraph</code> フォルダの <code>Kotobagraph.exe</code> をダブルクリックします。インストールは不要です。フォルダの中の <code>whispercpp_vulkan</code> は文字起こしのエンジンなので、動かさないでください。
           <div class="note">青い警告「WindowsによってPCが保護されました」が出たら、「詳細情報」→「実行」を押してください。電子署名が付いていないための警告です。</div></li>
         <li><strong>FFmpeg を入れる</strong>FFmpeg は同梱していません。画面の上に出る「FFmpegを自動ダウンロード」ボタンを押すと、<code>Kotobagraph.exe</code> と同じ場所に取得します。</li>
-        <li><strong>モデルを選ぶ</strong>はじめは、標準の <code>large-v3-turbo</code> のままで大丈夫です。迷ったときは「モデル比較」ボタンで、各モデルの特徴を見られます。モデルは、はじめて文字起こしをするときに自動でダウンロードします（<code>small</code> は約 470 MB、<code>large-v3-turbo</code> は約 1.6 GB）。</li>
+        <li><strong>モデルを選ぶ</strong>はじめは、標準の <code>large-v3-turbo</code> のままで大丈夫です。迷ったときは「モデル比較」ボタンで、各モデルの特徴を見られます。モデルは、はじめて文字起こしをするときに自動でダウンロードします（<code>haas-ja</code> は約 175 MB、<code>large-v3-turbo</code> は約 1.6 GB）。</li>
         <li><strong>デバイス（使う部品）を選ぶ</strong>
           <ul>
             <li>AMD / Intel の GPU：「（GPU の名前） (Vulkan)」</li>
@@ -298,7 +298,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
             <tr><td><code>large-v3-turbo</code><br>（標準）</td><td>large-v3 の高速版。精度をほぼ保ったまま数倍速く、句読点も自然</td><td>迷ったらこれ</td></tr>
             <tr><td><code>kotoba-whisper-v2.0</code></td><td>日本語特化。large-v3 の約6倍速く、精度も近い。句読点は少なめ</td><td>日本語だけの音声を、速く処理したいとき</td></tr>
             <tr><td><code>large-v3</code></td><td>最も精度が高い。処理にいちばん時間がかかる</td><td>雑音が多い音声や、専門用語が多い会話</td></tr>
-            <tr><td><code>small</code></td><td>いちばん軽い。精度は大きく下がる</td><td>ほかのモデルが重すぎるパソコン</td></tr>
+            <tr><td><code>haas-ja</code></td><td>いちばん軽い（約 175 MB）。日本語専用。難しい音声とカタカナ語は苦手。配布版では、GPU を選んでも CPU で処理します。初期プロンプト・VAD フィルター・高速探索モードは効きません</td><td>ほかのモデルが重すぎるパソコンで、日本語の音声を処理したいとき</td></tr>
           </tbody>
         </table>
       </div>
@@ -356,6 +356,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
     <section id="history">
       <h2>バージョン履歴</h2>
       <details class="qa" open><summary>新しい順（おもな変更）</summary><div><ul class="history">
+          <li><b>v2.2.0：</b>軽い日本語専用モデル haas-ja を追加（配布版では CPU で処理。重み約 175 MB は初回に自動で取得）。これに伴い、small はモデルの選択から外しました。取得済みの <code>models\ggml\ggml-small.bin</code> は自動では消えないので、不要ならご自分で削除できます</li>
           <li><b>v2.1.2：</b>プログラムの中に、作者のパソコンのフォルダ名が残っていたのを取り除きました（機能の変更はありません）</li>
           <li><b>v2.1.1：</b>初回の起動や FFmpeg のダウンロードの後に「不足ファイルがあります (modelsフォルダ)」と出ていたのを修正（models フォルダは自動で作られます）</li>
           <li><b>v2.1.0：</b>議事録のデザインを4案から見本を見ながら選べるようにし、AI の返事を貼って Word・Outlook 向けにコピー、または HTML で保存できるように。議事録の様式 A〜D と、追加指示の入力欄を追加。録音タブで、録音を始める前でも音量メーターが動くように</li>
@@ -386,7 +387,7 @@ p.site-link{max-width:1120px;margin:32px auto 0;padding:0 20px;text-align:center
       <h2>使っている技術とライセンス</h2>
       <ul>
         <li>音声認識：<a href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a>（MIT。Vulkan 版）</li>
-        <li>モデル（ダウンロードして使います。同梱はしていません）：OpenAI Whisper（MIT）、<a href="https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0" target="_blank" rel="noopener">kotoba-whisper v2.0</a>（Apache-2.0）</li>
+        <li>モデル（ダウンロードして使います。同梱はしていません）：OpenAI Whisper（MIT）、<a href="https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0" target="_blank" rel="noopener">kotoba-whisper v2.0</a>（Apache-2.0）、<a href="https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.0-Ternary" target="_blank" rel="noopener">Haas-ja v1.0 Ternary</a>（Apache-2.0。元は <a href="https://huggingface.co/third-intelligence/Haas-ja-v1.0" target="_blank" rel="noopener">third-intelligence/Haas-ja-v1.0</a>、Apache-2.0）</li>
         <li>FFmpeg：ボタンを押したときだけダウンロードします。同梱はしていません（<a href="https://ffmpeg.org/legal.html" target="_blank" rel="noopener">FFmpeg のライセンス</a>）</li>
         <li>そのほかの部品のライセンスは、<a href="https://github.com/retzrs-ops/Kotobagraph-release/blob/main/THIRD_PARTY_LICENSES.txt" target="_blank" rel="noopener">THIRD_PARTY_LICENSES.txt</a> に載せています</li>
       </ul>

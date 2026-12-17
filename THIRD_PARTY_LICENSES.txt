@@ -233,12 +233,38 @@ Rust の部品（exe に入るもの）。[ ] 内はライセンスの表記の�
 - zmij 1.0.23  [MIT]  https://github.com/dtolnay/zmij
 - zune-core 0.5.3  [MIT OR Apache-2.0 OR Zlib]  https://github.com/etemesi254/zune-image
 - zune-jpeg 0.5.15  [MIT OR Apache-2.0 OR Zlib]  https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
+- crossbeam-deque 0.8.8  [MIT OR Apache-2.0]  https://github.com/crossbeam-rs/crossbeam
+- crossbeam-epoch 0.9.21  [MIT OR Apache-2.0]  https://github.com/crossbeam-rs/crossbeam
+- dyn-stack 0.13.2  [MIT]  https://codeberg.org/sarah-quinones/dyn-stack
+- either 1.19.0  [MIT OR Apache-2.0]  https://github.com/rayon-rs/either
+- gemm 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-c32 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-c64 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-common 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-f16 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-f32 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- gemm-f64 0.18.2  [MIT]  https://github.com/sarah-ek/gemm/
+- hound 3.5.1  [Apache-2.0]  https://github.com/ruuda/hound
+- libm 0.2.16  [MIT]  https://github.com/rust-lang/compiler-builtins
+- num-complex 0.4.6  [MIT OR Apache-2.0]  https://github.com/rust-num/num-complex
+- num-integer 0.1.47  [MIT OR Apache-2.0]  https://github.com/rust-num/num-integer
+- primal-check 0.3.4  [MIT OR Apache-2.0]  https://github.com/huonw/primal
+- pulp 0.21.5  [MIT]  https://github.com/sarah-ek/pulp/
+- raw-cpuid 11.6.0  [MIT]  https://github.com/gz/rust-cpuid
+- rayon 1.12.0  [MIT OR Apache-2.0]  https://github.com/rayon-rs/rayon
+- rayon-core 1.13.0  [MIT OR Apache-2.0]  https://github.com/rayon-rs/rayon
+- reborrow 0.5.5  [MIT]  https://github.com/sarah-ek/reborrow/
+- rustfft 6.4.1  [MIT OR Apache-2.0]  https://github.com/ejmahler/RustFFT
+- safetensors 0.5.3  [Apache-2.0]  https://github.com/huggingface/safetensors
+- strength_reduce 0.2.4  [MIT OR Apache-2.0]  http://github.com/ejmahler/strength_reduce
+- transpose 0.2.3  [MIT OR Apache-2.0]  https://github.com/ejmahler/transpose
 - whisper.cpp b4938  [MIT]  https://github.com/ggml-org/whisper.cpp  （whisper-cli.exe。Vulkan 版をビルドして同梱。本文は下の「LICENSE TEXTS」）
 
 FFmpeg / FFprobe は同梱していません。利用者が画面のボタンで取得します。
 
 実行時にダウンロードするもの（同梱はしていません） / Downloaded at run time (not bundled):
   Whisper モデル（OpenAI Whisper: MIT）・kotoba-whisper（Apache-2.0）: 初回に取得
+  Haas-ja 三値版の重み（Apache-2.0）: haas-ja を初めて使う時に Hugging Face から取得
   FFmpeg / FFprobe: 利用者が画面のボタンで取得（https://ffmpeg.org/legal.html）
   Microsoft Edge WebView2 Runtime: Windows 側のものを使う（同梱しない）
 
@@ -690,6 +716,62 @@ MIT・BSD・Zlib などの本文には、その部品の著作権表示が必要
 - webview2-com-sys 0.39.1
 - winnow 1.0.5
 - zmij 1.0.23
+- crossbeam-deque 0.8.8
+    Copyright (c) 2019 The Crossbeam Project Developers
+- crossbeam-epoch 0.9.21
+    Copyright (c) 2019 The Crossbeam Project Developers
+- dyn-stack 0.13.2
+    Copyright (c) 2022 sarah
+- either 1.19.0
+    Copyright (c) 2015
+- gemm 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-c32 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-c64 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-common 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-f16 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-f32 0.18.2
+    Copyright (c) 2021 sarah
+- gemm-f64 0.18.2
+    Copyright (c) 2021 sarah
+- hound 3.5.1
+- libm 0.2.16
+    Copyright (c) 2018 Jorge Aparicio
+    Copyright © 2005-2020 Rich Felker, et al.
+    Copyright © 1993,2004 Sun Microsystems or
+    Copyright © 2003-2011 David Schultz or
+    Copyright © 2003-2009 Steven G. Kargl or
+    Copyright © 2003-2009 Bruce D. Evans or
+    Copyright © 2008 Stephen L. Moshier or
+    Copyright © 2017-2018 Arm Limited
+- num-complex 0.4.6
+    Copyright (c) 2014 The Rust Project Developers
+- num-integer 0.1.47
+    Copyright (c) 2014 The Rust Project Developers
+- primal-check 0.3.4
+    Copyright (c) 2014 Huon Wilson
+- pulp 0.21.5
+    Copyright (c) 2021 sarah
+- raw-cpuid 11.6.0
+    Copyright (c) 2015 Gerd Zellweger
+- rayon 1.12.0
+    Copyright (c) 2010 The Rust Project Developers
+- rayon-core 1.13.0
+    Copyright (c) 2010 The Rust Project Developers
+- reborrow 0.5.5
+    Copyright (c) 2022 sarah
+- rustfft 6.4.1
+    Copyright (c) 2015 The RustFFT Developers
+- safetensors 0.5.3
+- strength_reduce 0.2.4
+    Copyright (c) 2015 The RustFFT Developers
+- transpose 0.2.3
+    Copyright 2022 The transpose developers
+    Copyright (c) 2022 The transpose Developers
 
 ==============================================================================
 LICENSE TEXTS
@@ -721,6 +803,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+----- Haas-ja の移植コードと重み (Apache-2.0) -----
+Haas-ja の推論(kotobagraph-haas)
+------------------------------------------------------------------------------
+Kotobagraph の「haas-ja」は、次のモデルと推論コード(haas.py / packing.py)を Rust へ移植したものです。
+移植にあたって内容を変更しています。
+
+- third-intelligence/Haas-ja-v1.0
+- StudioYebisu-ship-it/Haas-ja-v1.0-Ternary (haas.py / packing.py、三値の重み)
+
+ライセンス: Apache License 2.0
+全文は、このファイルの「Apache-2.0 : LICENSE TEXT」を参照してください。
 
 
 ----- 0BSD : LICENSE TEXT -----
